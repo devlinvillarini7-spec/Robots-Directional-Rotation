@@ -49,11 +49,6 @@ namespace geode::cocos {
                 }
             }
         }
-        auto btnSpriteTry = frameName(getChild(node, 0));
-        if (
-            btnSpriteTry != "NIL_NODE"
-            and btnSpriteTry != "CANT_GET_FRAME_NAME"
-            ) return btnSpriteTry;
         return "CANT_GET_FRAME_NAME";
     }
     inline auto createDataNode(std::string id, std::string text = "", int tag = 0) {
